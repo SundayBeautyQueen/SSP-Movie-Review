@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>References – Sunday Beauty Queen</title>
+ <style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+    animation: fadeInPage 1s ease-in-out;
+}
+
+@keyframes fadeInPage { from { opacity:0; } to { opacity:1; } }
+
+.header {
+    background: #1f1f1f;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top:0;
+    z-index: 100;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    flex-wrap: wrap; /* allows wrapping on small screens */
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+}
+.logo span {
+    background: #ff6600;
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap; /* wrap nav links on small screens */
+}
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+}
+.nav a::after {
+    content:'';
+    display:block;
+    width:0%;
+    height:2px;
+    background: #ff6600;
+    transition: width 0.3s;
+    position:absolute;
+    bottom:-5px;
+    left:0;
+}
+.nav a:hover::after { width:100%; }
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+h1 {
+    font-size: 36px;
+    text-align: center;
+    color: #ff6600;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 26px;
+    margin-top: 20px;
+    color: #333;
+    text-align: left;
+    font-weight: 700;
+}
+
+.reference-item {
+    background: white;
+    padding: 20px 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+.reference-item a {
+    color: #1a73e8;
+    text-decoration: none;
+}
+
+.reference-item a:hover {
+    text-decoration: underline;
+}
+
+@keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(30px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* stagger animations */
+.reference-item:nth-child(1) { animation-delay: 0.2s; }
+.reference-item:nth-child(2) { animation-delay: 0.4s; }
+.reference-item:nth-child(3) { animation-delay: 0.6s; }
+.reference-item:nth-child(4) { animation-delay: 0.8s; }
+.reference-item:nth-child(5) { animation-delay: 1s; }
+.reference-item:nth-child(6) { animation-delay: 1.2s; }
+.reference-item:nth-child(7) { animation-delay: 1.4s; }
+.reference-item:nth-child(8) { animation-delay: 1.6s; }
+.reference-item:nth-child(9) { animation-delay: 1.8s; }
+.reference-item:nth-child(10) { animation-delay: 2s; }
+
+/* Mobile-friendly adjustments */
+@media(max-width: 900px) {
+    .header { flex-direction: column; align-items: flex-start; gap: 10px; }
+    .nav { justify-content: flex-start; gap: 10px; }
+    .container { padding: 0 15px; }
+    h1 { font-size: 28px; }
+    h2 { font-size: 22px; }
+}
+</style>
+
+</head>
+<body>
+
+  <div class="header">
+    <div class="logo"><span>*</span> MOVIE SITE</div>
+    <div class="nav">
+      <a href="index.html"><div><b>HOME</b></div></a>
+      <a href="reviews.html"><div><b>REVIEWS</b></div></a>
+      <a href="about.html"><div><b>ABOUT US</b></div></a>
+      <a href="references.html"><div><b>REFERENCES</b></div></a>
+    </div>
+  </div>
+
+  <div class="container">
+    <h1>References – <i>Sunday Beauty Queen</i></h1>
+
+    <h2>BISNAR, RAYMARK C.</h2>
+
+    <div class="reference-item">
+      Constable, N. (1997). <i>Sexuality and discipline among Filipina domestic workers in Hong Kong</i>. American Ethnologist, 24(3), 539–558. <a href="https://doi.org/10.1525/ae.1997.24.3.539" target="_blank">https://doi.org/10.1525/ae.1997.24.3.539</a>
+    </div>
+
+    <div class="reference-item">
+      Ortuzar, J. (2020). Foreign maids and beauty queens: Filipina labour and amateur performance in Hong Kong. <i>Performance Research, 25</i>(1), 81–87. <a href="https://doi.org/10.1080/13528165.2020.1738116" target="_blank">https://doi.org/10.1080/13528165.2020.1738116</a>
+    </div>
+
+    <div class="reference-item">
+      Piocos, C. M. (2022). The queer promise of pageantry: Queering feminized migration and the labor of care in <i>Sunday Beauty Queen</i> (2016). <i>Feminist Media Studies, 22</i>(7), 1729–1744. <a href="https://doi.org/10.1080/14680777.2021.1906297" target="_blank">https://doi.org/10.1080/14680777.2021.1906297</a>
+    </div>
+
+    <h2>BUENAFE, CURT JAMES P.</h2>
+
+    <div class="reference-item">
+      GMA News Online. (2016). <i>Sunday Beauty Queen — An engaging peek into the lives of OFWs in Hong Kong</i>. <a href="https://www.gmanetwork.com/news/lifestyle/artandculture/593396/sunday-beauty-queen-an-engaging-peek-into-the-lives-of-ofws-in-hong-kong/story/" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      Far East Film Festival. (n.d.). <i>Sunday Beauty Queen — Film info</i>. <a href="https://www.fareastfilm.com/" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      IMDb. (2016). <i>Sunday Beauty Queen (2016)</i>. <a href="https://www.imdb.com" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      Philstar. (n.d.). <i>Why it took four years to put Sunday Beauty Queen to can</i>. <a href="https://www.philstar.com" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      Philstar Lifestyle. (2017). <i>Sa Wakas... Sunday Beauty Queen</i>. <a href="https://www.philstar.com" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      Media Diversity Institute. (n.d.). <i>Sunday Beauty Queen tells Filipino workers’ stories</i>. <a href="https://www.media-diversity.org" target="_blank">Link</a>
+    </div>
+
+
+     <!-- Mark Cristobal -->
+    <h2>CRISTOBAL, MARK ROMMEL A.</h2>
+
+    <div class="reference-item">
+      Philstar. (n.d.). <i>Why it took four years to put Sunday Beauty Queen to can</i>. <a href="https://www.philstar.com" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      Philstar Lifestyle. (2017). <i>Sa Wakas... Sunday Beauty Queen</i>. <a href="https://www.philstar.com" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      Media Diversity Institute. (n.d.). <i>Sunday Beauty Queen tells Filipino workers’ stories</i>. <a href="https://www.media-diversity.org" target="_blank">Link</a>
+    </div>
+
+        <!-- Aldrin Lazaraga -->
+    <h2>LAZARAGA, ALDRIN L.</h2>
+
+    <div class="reference-item">
+      Lazaraga, A. (2016). <i>MMFF 2016 REVIEW: Sunday Beauty Queen presents reality that's endearing, heartbreaking, inspiring</i>. PEP.ph. <a href="https://www.pep.ph/guide/movies/24760/mmff-2016-review-sunday-beauty-queen-presents-reality-thats-endearing-heartbreaking-inspiring" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      Rotten Tomatoes. (n.d.). <i>Sunday Beauty Queen — Film page</i>. <a href="https://www.rottentomatoes.com/m/sunday_beauty_queen" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      Malay Mail. (2016). <i>Real-life Cinderella film delves into the plight of Hong Kong maids</i>. <a href="https://www.malaymail.com/news/life/2016/12/19/real-life-cinderella-film-delves-into-the-plight-of-hong-kong-maids/1266899" target="_blank">Link</a>
+    </div>
+
+    <!-- Prince Adrian Natinga -->
+    <h2>NATINGA, PRINCE ADRIAN</h2>
+
+    <div class="reference-item">
+      Filmed in Ether. (n.d.). <i>Review: Sunday Beauty Queen</i>. <a href="https://www.filmedinether.com" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      Factual America Podcast. (2016). <i>Film Review: Sunday Beauty Queen (2016)</i>. <a href="https://www.factualamerica.com" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      The Final Golden Statue. (2016). <i>Film Review: Sunday Beauty Queen (2016)</i>. <a href="https://www.thefinalgoldenstatue.com" target="_blank">Link</a>
+    </div>
+
+    <!-- Anthony Noe -->
+    <h2>NOE, ANTHONY B.</h2>
+
+    <div class="reference-item">
+      Tan, S. (2023). When the home is also the workplace: Women migrant domestic workers’ experiences under the live-in policy in Singapore and Hong Kong. <i>Anti-Trafficking Review, 20</i>, 75–91. <a href="https://doi.org/10.14197/atr.201223205" target="_blank">https://doi.org/10.14197/atr.201223205</a>
+    </div>
+
+    <div class="reference-item">
+      Philippine Political Science Journal. (2015). <i>Examining the struggles for domestic workers: Hong Kong and the Philippines as interacting sites of activism</i>. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4071950" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      Rachel, S., & Arvir, T. (2019). <i>Migration, gender, cities</i>. <a href="https://www.researchgate.net/publication/332427115_Migration_Gender_Cities" target="_blank">Link</a>
+    </div>
+
+    <!-- Relente Jan Paul -->
+    <h2>RELENTE, JAN PAUL M.</h2>
+
+    <div class="reference-item">
+      Piocos, C. M. (2021). <i>The queer promise of pageantry in Sunday Beauty Queen</i>. <a href="https://www.tandfonline.com/doi/abs/10.1080/14680777.2021.1906297" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      Wikipedia. (2024). <i>Sunday Beauty Queen</i>. <a href="https://en.wikipedia.org/wiki/Sunday_Beauty_Queen" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      Variety. (2016). <i>Busan Film Review: Sunday Beauty Queen</i>. <a href="https://m.imdb.com/news/ni60348598/" target="_blank">Link</a>
+    </div>
+
+    <!-- Vics J Clarence -->
+    <h2>VICS, J-CLARENCE B.</h2>
+
+    <div class="reference-item">
+      PNA News. (2023). <i>Predatory loans and debt leading to OFW suicides</i>. <a href="https://www.pna.gov.ph/articles/1248668" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      Inquirer Global Nation. (2023). <i>Emotional struggles and OFW suicide cases</i>. <a href="https://globalnation.inquirer.net/274021/ofw-suicides-caused-by-love-money-issues-according-to-owwa" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      ABS-CBN News. (2025). <i>Two OFWs reported missing in Hong Kong</i>. <a href="https://www.abs-cbn.com/news/nation/2025/10/14/2-ofws-reported-missing-in-hong-kong-1720" target="_blank">Link</a>
+    </div>
+
+    <!-- Tadlas -->
+    <h2>TADLAS, LAWRENCE KING P.</h2>
+
+    <div class="reference-item">
+      Saldua, L. R., Baptista, D. L. M., & Rabago, J. K. M. (2025). Feminist perspective on the experiences of Filipino domestic workers in Hong Kong: A phenomenological study. <i>Asian Research Journal of Arts & Social Sciences, 23</i>(6), 22–34. <a href="https://doi.org/10.9734/arjass/2025/v23i6698" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      Manipon, A. J. (2004). <i>Reading Filipina migrant workers in Hong Kong: A feminist and cultural politics of transformation</i> (MPhil thesis). Lingnan University. <a href="https://commons.ln.edu.hk/otd/4" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      Huang, J. (2021). Bordering domesticity: Filipina domestic workers in Hong Kong’s contemporary art. <i>Journal of Contemporary Chinese Art, 8</i>(1), 33–48. <a href="https://doi.org/10.1386/jcca_00036_1" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      Truong, T.-D., & Quesada-Bondad, A. (2013). Intersectionality and structural vulnerability: Filipina domestic workers in Hong Kong, Singapore, and Qatar. In <i>Migration, Gender and Social Justice</i> (pp. 227–239). Springer. <a href="https://doi.org/10.1007/978-3-642-28012-2_12" target="_blank">Link</a>
+    </div>
+
+    <div class="reference-item">
+      Roces, M. (2022). Sunday Cinderellas: Dress and self-transformation of Filipina domestic workers in Singapore. <i>International Quarterly for Asian Studies, 53</i>(1), 121–142. <a href="https://doi.org/10.11588/iqas.2022.1.18828" target="_blank">Link</a>
+    </div>
+
+  </div>
+
+</body>
+</html>

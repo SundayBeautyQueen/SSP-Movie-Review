@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sunday Beauty Queen - Movie Review</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body {
+        font-family: 'Montserrat', sans-serif;
+        background: #f7f7f7;
+        color: #222;
+        line-height: 1.6;
+        overflow-x: hidden;
+        animation: fadePage 1s ease-in-out;
+    }
+
+    @keyframes fadePage {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+
+    /* Header */
+    .header {
+        background: #1f1f1f;
+        color: white;
+        padding: 15px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top:0;
+        z-index: 100;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 24px;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        letter-spacing: 1px;
+    }
+    .logo span {
+        background: #ff6600;
+        color: #fff;
+        padding: 6px 10px;
+        border-radius: 50%;
+        margin-right: 10px;
+        font-weight: bold;
+    }
+
+    .nav {
+        display: flex;
+        gap: 25px;
+        flex-wrap: wrap;
+    }
+
+    .nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        position: relative;
+    }
+    .nav a::after {
+        content:'';
+        display:block;
+        width:0%;
+        height:2px;
+        background: #ff6600;
+        transition: width 0.3s;
+        position:absolute;
+        bottom:-5px;
+        left:0;
+    }
+    .nav a:hover::after { width:100%; }
+
+    /* Banner */
+    .banner {
+        position: relative;
+        height: 500px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: white;
+        background: url('banner.png') center/cover no-repeat;
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeInUp 1s forwards;
+    }
+
+    .banner::after {
+        content:'';
+        position:absolute;
+        top:0; left:0;
+        width:100%; height:100%;
+        background: rgba(0,0,0,0.5);
+    }
+
+    .banner h1 {
+        position: relative;
+        font-size: 48px;
+        z-index: 1;
+        font-weight: 700;
+        letter-spacing: 2px;
+    }
+
+    .banner .play-icon {
+        position: absolute;
+        font-size: 100px;
+        color: rgba(255,255,255,0.8);
+        z-index: 1;
+        transition: transform 0.3s, color 0.3s;
+    }
+
+    .banner:hover .play-icon {
+        transform: scale(1.1);
+        color: #ff6600;
+    }
+
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        padding: 50px 40px;
+        gap: 40px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    /* Sidebar */
+    .sidebar {
+        flex: 1 1 300px;
+        background: white;
+        border-radius: 15px;
+        padding: 20px;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeInUp 1s forwards;
+        animation-delay: 0.3s;
+    }
+
+    .poster img {
+        width: 100%;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        margin-bottom: 20px;
+    }
+
+    .info .label {
+        font-weight: 700;
+        color: #333;
+    }
+
+    .cast {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin: 15px 0;
+    }
+
+    .cast img {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        object-fit: cover;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        transition: transform 0.3s;
+    }
+
+    .cast img:hover { transform: scale(1.1); }
+
+    .btn {
+        display: block;
+        width: 100%;
+        padding: 12px;
+        background: #ff6600;
+        color: white;
+        font-weight: 700;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        margin-top: 10px;
+        transition: background 0.3s, transform 0.3s;
+    }
+
+    .btn:hover {
+        background: #e65c00;
+        transform: scale(1.03);
+    }
+
+    /* Content */
+    .content {
+        flex: 2 1 600px;
+        background: white;
+        border-radius: 15px;
+        padding: 30px;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeInUp 1s forwards;
+        animation-delay: 0.6s;
+    }
+
+    .content h2 {
+        font-size: 26px;
+        margin-bottom: 20px;
+        color: #ff6600;
+    }
+
+    .content p {
+        margin-bottom: 15px;
+        color: #555;
+    }
+
+    @keyframes fadeInUp {
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsive adjustments */
+    @media(max-width: 900px){
+        .container { 
+            flex-direction: column; 
+            padding: 30px 20px; 
+        }
+        .banner h1 { font-size: 36px; }
+        .sidebar, .content { width: 100%; padding: 20px; }
+        .cast img { width: 50px; height: 50px; }
+        .btn { padding: 10px; font-size: 14px; }
+    }
+
+    @media(max-width: 500px){
+        .header {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 10px 15px;
+        }
+        .nav { gap: 10px; }
+        .banner {
+            height: 300px;
+        }
+        .banner h1 { font-size: 22px; }
+        .banner .play-icon { font-size: 70px; }
+        .cast img { width: 40px; height: 40px; }
+    }
+</style>
+</head>
+<body>
+
+<div class="header">
+    <div class="logo"><span>*</span> MOVIE SITE</div>
+    <div class="nav">
+        <a href="index.html">HOME</a>
+        <a href="reviews.html">REVIEWS</a>
+        <a href="about.html">ABOUT US</a>
+        <a href="references.html">REFERENCES</a>
+    </div>
+</div>
+
+<a href="https://www.youtube.com/watch?v=TB_bwb7K-7E" target="_blank" style="text-decoration:none;">
+<div class="banner">
+    <h1>SUNDAY BEAUTY QUEEN</h1>
+    <div class="play-icon">▶</div>
+</div>
+</a>
+
+<div class="container">
+    <div class="sidebar">
+        <div class="poster">
+            <img src="poster.jpg" alt="Movie Poster" />
+        </div>
+        <div class="info">
+            <div><span class="label">Directed by:</span> Baby Ruth Villarama</div>
+            <div class="cast">
+                <img src="chen.jpg" />
+                <img src="Leo Selomenio.jpg" />
+                <img src="Rudelie Acosta.jpg" />
+                <img src="Jacobo.png" />
+                <img src="Fatima Guzman.png" />
+                <img src="Jack_Soo_1975.png" />
+            </div>
+            <div><span class="label">Running Time:</span> 143 Minutes</div>
+            <div><span class="label">Genre:</span> Drama, Documentary</div>
+            <button class="btn">Purchase Tickets</button>
+        </div>
+    </div>
+
+    <div class="content">
+        <h2>"Sometimes while washing the dishes, I look outside and watch the airplanes, wondering when I can go home..."</h2>
+        <p>
+            One Sunday night, Filipino women in Hong Kong turned on the glitz and celebrated their cultures, their sisterhood, 
+            and their individuality by participating in a beauty pageant by and for each other. Later that night, one of the contestants, Rudelie, returned home to the Chinese family for whom she works as a maid, only to be fired for violating her curfew. According to Hong Kong law, she now has 14 days to find a new job or face deportation.
+        </p>
+        <p>
+            Rudelie’s ill-fated night is exemplary of Overseas Filipino Worker (OFW) life, where the harsh, 
+            thankless realities of domestic labor are interrupted by only momentary glimpses of play and fantasy. Baby Ruth Villarama’s loving Sunday Beauty Queen captures OFWs at work and during that one day of the week they get off, when, as any Hong Konger can attest, the women congregate in the streets to commune, crack jokes, celebrate birthdays, and even throw beauty pageants. At the head of the table is the smiling Leo, a queer godfather of sorts with a knack for solving problems, mounting events, and bringing people together. Villarama captures so well the details of a life where there is little boundary between the personal and professional spheres. Relationships between maids and the families they serve come and go, often tearfully, and often reminding the women of the families they left behind in the Philippines. The balikbayan box, perhaps most melancholic of all, provides tactile connections across oceans. All of which makes the pageant that much more propulsive and emancipatory: the women dance, strut, and color their lives, self-fashioning their self-worth and entertaining each other to instill pride on Sunday and beyond.
+        </p>
+    </div>
+</div>
+
+</body>
+</html>

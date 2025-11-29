@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About Us - Movie Review Team</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #f5f5f5;
+    color: #333;
+    animation: fadeInPage 1s ease-in-out;
+}
+
+@keyframes fadeInPage { from { opacity:0; } to { opacity:1; } }
+
+.header {
+    background: #1f1f1f;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top:0;
+    z-index: 100;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    flex-wrap: wrap; /* added to wrap items on small screens */
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+}
+.logo span {
+    background: #ff6600;
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap; /* allow nav items to wrap on small screens */
+}
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+}
+.nav a::after {
+    content:'';
+    display:block;
+    width:0%;
+    height:2px;
+    background: #ff6600;
+    transition: width 0.3s;
+    position:absolute;
+    bottom:-5px;
+    left:0;
+}
+.nav a:hover::after { width:100%; }
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+h2 {
+    font-size: 36px;
+    text-align: center;
+    color: #ff6600;
+    margin-bottom: 30px;
+}
+
+.member {
+    display: flex;
+    gap: 20px;
+    background: linear-gradient(135deg, #ffffff, #fff9e6);
+    padding: 20px 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeMember 0.8s ease forwards;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.member:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.18);
+}
+
+@keyframes fadeMember {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Stagger animations */
+.member:nth-child(1) { animation-delay: 0.1s; }
+.member:nth-child(2) { animation-delay: 0.2s; }
+.member:nth-child(3) { animation-delay: 0.3s; }
+.member:nth-child(4) { animation-delay: 0.4s; }
+.member:nth-child(5) { animation-delay: 0.5s; }
+.member:nth-child(6) { animation-delay: 0.6s; }
+.member:nth-child(7) { animation-delay: 0.7s; }
+.member:nth-child(8) { animation-delay: 0.8s; }
+.member:nth-child(9) { animation-delay: 0.9s; }
+
+.member img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #ff6600;
+}
+
+.member-info h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: #1f1f1f;
+}
+
+.member-info p {
+    font-size: 14px;
+    margin: 3px 0;
+    color: #555;
+}
+
+/* Mobile-friendly adjustments */
+@media (max-width: 900px) {
+    .header { flex-direction: column; align-items: flex-start; gap: 10px; }
+    .nav { justify-content: flex-start; gap: 10px; }
+    .member { flex-direction: column; align-items: center; text-align: center; }
+    .member img { margin-bottom: 10px; }
+    .member-info { flex: unset; }
+}
+</style>
+
+</head>
+<body>
+
+<div class="header">
+    <div class="logo"><span>*</span> MOVIE SITE</div>
+    <div class="nav">
+        <a href="index.html">HOME</a>
+        <a href="reviews.html">REVIEWS</a>
+        <a href="about.html">ABOUT US</a>
+        <a href="references.html">REFERENCES</a>
+    </div>
+</div>
+
+<div class="container">
+    <h2>Meet the Team </h2>
+
+    <div class="member">
+        <img src="raym.png" alt="Raymark">
+        <div class="member-info">
+            <h3>BISNAR, RAYMARK C.</h3>
+            <p><strong>Course & Section:</strong> BC5DA</p>
+            <p><strong>Role:</strong> Writer & Researcher & Leader</p>
+            <p><strong>Contribution:</strong> Wrote the main movie reviews and summaries, ensuring clarity and accuracy.</p>
+        </div>
+    </div>
+
+    <div class="member">
+        <img src="curt.png" alt="Curt">
+        <div class="member-info">
+            <h3>BUENAFE, CURT JAMES P.</h3>
+            <p><strong>Course & Section:</strong> BC5DA</p>
+            <p><strong>Role:</strong> Editor</p>
+            <p><strong>Contribution:</strong> Edited content for grammar, flow, and consistency; ensured proper formatting of reviews.</p>
+        </div>
+    </div>
+
+    <div class="member">
+        <img src="cristobal.png" alt="Mark">
+        <div class="member-info">
+            <h3>CRISTOBAL, MARK ROMMEL A.</h3>
+            <p><strong>Course & Section:</strong> BC5DA</p>
+            <p><strong>Role:</strong> Tester</p>
+            <p><strong>Contribution:</strong> Tested website functionality, responsiveness, and cross-browser compatibility.</p>
+        </div>
+    </div>
+
+    <div class="member">
+        <img src="aldrin.png" alt="Aldrin">
+        <div class="member-info">
+            <h3>LAZARAGA, ALDRIN L.</h3>
+            <p><strong>Course & Section:</strong> BC5DA</p>
+            <p><strong>Role:</strong> Researcher</p>
+            <p><strong>Contribution:</strong> Gathered accurate information about movies, directors, casts, and context.</p>
+        </div>
+    </div>
+
+    <div class="member">
+        <img src="prinz.png" alt="Prince">
+        <div class="member-info">
+            <h3>NATINGA, PRINCE ADRIAN</h3>
+            <p><strong>Course & Section:</strong> BC5DA</p>
+            <p><strong>Role:</strong> Developer</p>
+            <p><strong>Contribution:</strong> Implemented HTML, CSS, animations; handled navigation, banners, and interactive elements.</p>
+        </div>
+    </div>
+
+    <div class="member">
+        <img src="noe.png" alt="Anthony">
+        <div class="member-info">
+            <h3>NOE, ANTHONY B.</h3>
+            <p><strong>Course & Section:</strong> BC5DA</p>
+            <p><strong>Role:</strong> Coordinator</p>
+            <p><strong>Contribution:</strong> Managed project deadlines, coordinated tasks, and ensured timely completion.</p>
+        </div>
+    </div>
+
+    <div class="member">
+        <img src="jp.png" alt="Jan Paul">
+        <div class="member-info">
+            <h3>RELENTE, JAN PAUL M.</h3>
+            <p><strong>Course & Section:</strong> BC5DA</p>
+            <p><strong>Role:</strong> Designer</p>
+            <p><strong>Contribution:</strong> Created website layout, selected colors, fonts, and visual design.</p>
+        </div>
+    </div>
+
+    <div class="member">
+        <img src="vics.png" alt="J-Clarence">
+        <div class="member-info">
+            <h3>VICS, J-CLARENCE B.</h3>
+            <p><strong>Course & Section:</strong> BC5DA</p>
+            <p><strong>Role:</strong> Multimedia</p>
+            <p><strong>Contribution:</strong> Added images, banners, video links; ensured proper display of posters and cast photos.</p>
+        </div>
+    </div>
+
+    <div class="member">
+        <img src="TADLAS.jpg" alt="Lawrence">
+        <div class="member-info">
+            <h3>TADLAS, LAWRENCE KING P.</h3>
+            <p><strong>Course & Section:</strong> BC5DA</p>
+            <p><strong>Role:</strong> Tester</p>
+            <p><strong>Contribution:</strong> Tested website functionality, responsiveness, and hover effects.</p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
